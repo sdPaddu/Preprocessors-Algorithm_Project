@@ -1,0 +1,154 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Pradeep_1\\Preprocessors\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D2E6D268-2B0E-4E91-9B1A-A27A758D4B2D}|Preprocessors\\Preprocessors.csproj|D:\\Pradeep_1\\Preprocessors\\preprocessors\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D2E6D268-2B0E-4E91-9B1A-A27A758D4B2D}|Preprocessors\\Preprocessors.csproj|solutionrelative:preprocessors\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2E6D268-2B0E-4E91-9B1A-A27A758D4B2D}|Preprocessors\\Preprocessors.csproj|d:\\pradeep_1\\preprocessors\\preprocessors\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2E6D268-2B0E-4E91-9B1A-A27A758D4B2D}|Preprocessors\\Preprocessors.csproj|solutionrelative:preprocessors\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2E6D268-2B0E-4E91-9B1A-A27A758D4B2D}|Preprocessors\\Preprocessors.csproj|D:\\Pradeep_1\\Preprocessors\\preprocessors\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2E6D268-2B0E-4E91-9B1A-A27A758D4B2D}|Preprocessors\\Preprocessors.csproj|solutionrelative:preprocessors\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2E6D268-2B0E-4E91-9B1A-A27A758D4B2D}|Preprocessors\\Preprocessors.csproj|D:\\Pradeep_1\\Preprocessors\\preprocessors\\login form.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D2E6D268-2B0E-4E91-9B1A-A27A758D4B2D}|Preprocessors\\Preprocessors.csproj|solutionrelative:preprocessors\\login form.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2E6D268-2B0E-4E91-9B1A-A27A758D4B2D}|Preprocessors\\Preprocessors.csproj|D:\\Pradeep_1\\Preprocessors\\preprocessors\\login form.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2E6D268-2B0E-4E91-9B1A-A27A758D4B2D}|Preprocessors\\Preprocessors.csproj|solutionrelative:preprocessors\\login form.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2E6D268-2B0E-4E91-9B1A-A27A758D4B2D}|Preprocessors\\Preprocessors.csproj|D:\\Pradeep_1\\Preprocessors\\preprocessors\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{D2E6D268-2B0E-4E91-9B1A-A27A758D4B2D}|Preprocessors\\Preprocessors.csproj|solutionrelative:preprocessors\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2E6D268-2B0E-4E91-9B1A-A27A758D4B2D}|Preprocessors\\Preprocessors.csproj|D:\\Pradeep_1\\Preprocessors\\preprocessors\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2E6D268-2B0E-4E91-9B1A-A27A758D4B2D}|Preprocessors\\Preprocessors.csproj|solutionrelative:preprocessors\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainForm.cs [Design]",
+              "DocumentMoniker": "D:\\Pradeep_1\\Preprocessors\\Preprocessors\\MainForm.cs",
+              "RelativeDocumentMoniker": "Preprocessors\\MainForm.cs",
+              "ToolTip": "D:\\Pradeep_1\\Preprocessors\\Preprocessors\\MainForm.cs [Design]",
+              "RelativeToolTip": "Preprocessors\\MainForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-21T07:01:25.898Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainForm.cs",
+              "DocumentMoniker": "D:\\Pradeep_1\\Preprocessors\\Preprocessors\\MainForm.cs",
+              "RelativeDocumentMoniker": "Preprocessors\\MainForm.cs",
+              "ToolTip": "D:\\Pradeep_1\\Preprocessors\\Preprocessors\\MainForm.cs",
+              "RelativeToolTip": "Preprocessors\\MainForm.cs",
+              "ViewState": "AQIAAJkBAAAAAAAAAAApwM8AAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-21T07:01:26.267Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "App.config",
+              "DocumentMoniker": "D:\\Pradeep_1\\Preprocessors\\Preprocessors\\App.config",
+              "RelativeDocumentMoniker": "Preprocessors\\App.config",
+              "ToolTip": "D:\\Pradeep_1\\Preprocessors\\Preprocessors\\App.config",
+              "RelativeToolTip": "Preprocessors\\App.config",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA0AAAAQAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2024-05-21T07:01:26.388Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "D:\\Pradeep_1\\Preprocessors\\Preprocessors\\Class1.cs",
+              "RelativeDocumentMoniker": "Preprocessors\\Class1.cs",
+              "ToolTip": "D:\\Pradeep_1\\Preprocessors\\Preprocessors\\Class1.cs",
+              "RelativeToolTip": "Preprocessors\\Class1.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-21T07:01:26.389Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Login Form.cs [Design]",
+              "DocumentMoniker": "D:\\Pradeep_1\\Preprocessors\\Preprocessors\\Login Form.cs",
+              "RelativeDocumentMoniker": "Preprocessors\\Login Form.cs",
+              "ToolTip": "D:\\Pradeep_1\\Preprocessors\\Preprocessors\\Login Form.cs [Design]",
+              "RelativeToolTip": "Preprocessors\\Login Form.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-21T07:01:26.391Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Login Form.cs",
+              "DocumentMoniker": "D:\\Pradeep_1\\Preprocessors\\Preprocessors\\Login Form.cs",
+              "RelativeDocumentMoniker": "Preprocessors\\Login Form.cs",
+              "ToolTip": "D:\\Pradeep_1\\Preprocessors\\Preprocessors\\Login Form.cs",
+              "RelativeToolTip": "Preprocessors\\Login Form.cs",
+              "ViewState": "AQIAACEAAAAAAAAAAAAowBgAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-21T07:01:26.392Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Pradeep_1\\Preprocessors\\Preprocessors\\Program.cs",
+              "RelativeDocumentMoniker": "Preprocessors\\Program.cs",
+              "ToolTip": "D:\\Pradeep_1\\Preprocessors\\Preprocessors\\Program.cs",
+              "RelativeToolTip": "Preprocessors\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABQAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-21T07:01:26.394Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 1033,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
